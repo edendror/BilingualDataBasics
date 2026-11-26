@@ -74,6 +74,8 @@ NULL
   # NULL is the absence of a value - an empty object. 
   # It is different from NA, which is a placeholder for a missing value.
 
+#NONE in R - מספר לא חסר שלא ניתן לחשב אותו
+
 # Basic Data Structures --------------------------------------------------
 
 # a simple ordered sequence is called a "vector" in R
@@ -236,3 +238,5 @@ age <- difftime(now(), birthtime, units="days") # the difference between two dat
 age <- as.period(age) # convert the difftime to a "period" object (from the lubridate package)
 day(age) / 365.25 # convert the period to years (approximately)
   # for more, see the lubridate cheatsheet: https://rstudio.github.io/cheatsheets/html/lubridate.html
+
+

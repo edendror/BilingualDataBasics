@@ -1,6 +1,6 @@
 # In Python (and R too), everything is an object: numbers, text, lists, functions, and even libraries
 # objects have a type
-type(10) # the type of the number 10 is "int"
+type(10) # the type of the number 10 is "int" קיצור ל interger
 type("hello") # the type of the string "hello" is "str"
 
 # Object Assignment -----------------------------------------------------
@@ -41,13 +41,16 @@ default_str = str()
 "Hello goodbye"
 ""
 multiline_string = """This is a string
-that spans multiple lines"""
+that spans multiple lines""" # שלוש פעמים בשביל לרדת שורה
     # Python has no dedicated missing value for strings
+
+age = 25.0
 
 # String manipulation
 multiline_string + "\nhere is another line" # concatenate
 f"I am {age} years old" # f-strings are one of many ways to dynamically format strings in Python
 # base Python has powerful string manipulation - no need for libraries like stringr in R
+f"I am {int{age}} years old" # איך עושים את זה??
 "hi " * 3 # repeat a string
 "span" in multiline_string # check if a string is in another string
 multiline_string[0:4] # a slice of the string, from index 0 to 3
@@ -94,6 +97,7 @@ mixed_list = [[2,1],'B'] # lists use square brackets
 
 # indexing lists and tuples
 mixed_list[0] # first element of the list
+# בפייתון -1 הוא הערך האחרון בטופל\ליסט
 mixed_list[0][1] # second element of the first element of the list
 integer_list[-6::2] # from the 6th element from the end to the end, stepping by 2
 'B' in mixed_list # check if 'B' is in the list
